@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "wand-remote",
+	"version": "${version}",
+	"name": "Wand Remote",
+	"description": "A remote that raises a wand out of the ground and opens its hands.",
+	"authors": ["You"],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.example.ExampleMod"],
+		"client": ["com.example.client.ExampleModClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
